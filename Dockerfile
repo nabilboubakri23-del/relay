@@ -6,4 +6,5 @@ RUN apk add --no-cache ca-certificates unzip wget gettext \
 COPY config.template.json /etc/xray/config.template.json
 COPY entrypoint.sh /entrypoint.sh
 RUN chmod +x /entrypoint.sh
+EXPOSE 7860
 CMD ["/entrypoint.sh"]
